@@ -1,6 +1,6 @@
 # Template Version history
 # Content Version History
-# [Content Version History](https://github.com/EvanderChristianDumalang/unityfirebase/wiki/Content-Version-History)
+# Table of Content
 ## Introduction
 ## Technical Overview
 ### Target System Requirements
