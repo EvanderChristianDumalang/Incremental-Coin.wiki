@@ -1,5 +1,5 @@
 # Template Version history
-# [[https://github.com/EvanderChristianDumalang/unityfirebase/wiki/Content-Version-History|Content Version History]]
+# Content Version History
 # Table of Content
 ## Introduction
 ## Technical Overview
