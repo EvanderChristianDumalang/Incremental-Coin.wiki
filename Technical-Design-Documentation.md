@@ -92,13 +92,37 @@ Menyimpan data secara daring agar data aman sehingga tidak terjadi masalah pada 
 Solusi pertama dan kedua sangat bagus karena ketika luring file tetap bisa disimpan, dan akan diupload ketika daring
 # 4. Technical Design
 ## 4.1 Class Diagram
+![Class Diagram](https://cdn.discordapp.com/attachments/865590787050569752/895224215127621663/unknown.png)
 ## 4.2 Activity Diagram
+![Activity Diagram](https://cdn.discordapp.com/attachments/870562474313801769/895211347938258944/unknown.png)
 # 5. Administrative Data
-## 5.1 Server
-## 5.2 Database
-## 5.3 Other
+## 5.1 Server 
+| Item           | Value                                           | Note                                           |
+| -------------- | ----------------------------------------------- | ---------------------------------------------- |
+| Host IP        | Dynamic IP                                      | Tidak mempunyai IP pasti karna selalu berganti |
+| Domain Name    | gs://dilo---incremental-game-8d168.appspot.com/ | Domain storage firebase                        |
+| Google Account | Evansimba666@gmail.com                          | Akun google yang digunakan                     |
 # 6. Reusable Codes
-## 6.1 Modul A
-## 6.2 Modul B
+## 6.1 public enum AchievementType
+### 6.1.1 Description
+Modul ini digunakan untuk menambah tipe _achievement_ pada game
+### 6.1.2 How to Use
+Tipe _achievement_ bisa ditambah misalkan jumlah koin yang dimiliki maka dengan menambahkan _GoldAmount_ dan dibuat logikanya ketika pemain mencapai jumlah koin tertentu maka pemain mendapat _achievement_
+## 6.2 UserDataManager.Save(bool uploadToCloud = false)
+### 6.2.1 Description
+Modul ini digunakan untuk menyimpan pencapaian pemain ke local & cloud storage. Di dalam modul ini dikasih pilihan apakah mau menyimpan pencapaian pemain di cloud atau tidak tergantung dari nilai parameter itu sendiri.
+### 6.2.2 How to Use
+Bila ingin menyimpan suatu pencapaian pemain ke cloud atau local storage, maka kita tinggal memanggil modul tersebut. Apabila kita ingin menyimpannya ke cloud storage maka tinggal kasih nilai `true` pada parameter dalam modul.
+## 6.3 UserDataManager.Progress.Gold
+### 6.3.1 Description
+Modul ini digunakan untuk menyimpan nilai gold pada game ini. Nilai dari modul ini bisa bertambah apabila pemain terus meng-klik koin atau berkurang apabila nilai dari modul ini digunakan untuk membeli/upgrade item.
+### 6.3.2 How to Use
+Modul ini digunakan ketika kita ingin menambah atau mengurangi gold pada Game. Modul ini juga bisa digunakan sebagai perbandingan harga item. Sebagai contoh : apabila nilai dari modul ini kurang dari harga item, maka kita belum bisa membeli item tersebut.
+## 6.4 GameManager.AddGold(double value)
+### 6.4.1 Description
+Modul ini digunakan untuk menambah nilai Gold pada game. Apabila modul ini dipanggil maka otomatis nilai dari modul `UserDataManager.Progress.Gold` juga bertambah sesuai dengan nilai paramater `value` dan langsung menyimpan pencapaian pemain dengan memanggil modul `UserDataManager.Save(bool uploadToCloud = false)`.
+### 6.4.2 How to Use
+Modul ini digunakan ketika kita ingin menambah/Mengurangi gold pada Game. Contoh penggunaannya pada skrip TapArea.CS ketika setelah meng-upgrade item, maka dipanggil modul `GameManager.Instance.AddGold (-upgradeCost)` yang mengurangi nilai Gold pada game.
 # 7. Other Notes
+Belum ada penambahan lagi untuk Incremental game
 
