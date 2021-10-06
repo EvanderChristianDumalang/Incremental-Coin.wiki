@@ -27,14 +27,13 @@
 4. Technical Design
 -  4.1 System Architecture
 -  4.2 Class Diagram
--  4.3 Database Diagram
 5. Administrative Data
 -  5.1 Server
--  5.2 Database
--  5.3 Other
 6. Reusable Codes
--  6.1 FB Module
--  6.2 Blablabla Module
+-  6.1 public enum AchievementType
+-  6.2 UserDataManager.Save(bool uploadToCloud = false)
+-  6.3 UserDataManager.Progress.Gold
+-  6.4 GameManager.AddGold(double value)
 7. Other Notes
 # 1. Introduction
 _Incremental_ game merupakan game casual _idle clicker_ di mana pemain diharuskan untuk menekan koin berkali-kali untuk menambahkan jumlah koin yang dimiliki juga dengan meningkatkan level pada game, pemain akan mendapatkan lebih banyak koin pada game. Game ini akan mengsimulasikan ilmu fisika (_physics_) di dalamnya, serta mengimplementasikan konsep inheritance dalam _Object-Oriented Programming_ (OOP).
@@ -51,8 +50,8 @@ Pada game ini akan diimplementasikan fitur-fitur berikut:
 * _Save local dan cloud_
 # 2. Technical Overview
 ## 2.1 Target System Requirements
-Platform/OS: Android 9 API level 28
-RAM: 512 MB
+### Platform/OS: Android 9 API level 28
+### RAM: 512 MB
 ## 2.2 Tools Used
 | Users    | Tool                         | Use             |
 | -------- | ---------------------------- | --------------- |
@@ -123,7 +122,7 @@ Penambahan koin pada game jika kita menekan koin utama secara berulang-ulang dan
 ### 6.4.1 Description
 Modul digunakan untuk menambah koin pada game, `modul UserDataManager.Progress.Gold` dipanggil untuk menyimpan jumlah koin yang sudah dimiliki dan akan disimpan secara luring pada `UserDataManager.Save(bool uploadToCloud = false)` dan daring pada `UserDataManager.Save(bool uploadToCloud = true)`
 ### 6.4.2 How to Use
-Modul digunakan ketika pemain ingin menambah jumlah koin pada game dan akan berkurang jika player membeli level pada game dengan memanggil modul GameManager.Instance.AddGold(-upgradeCost)` 
+Modul digunakan ketika pemain ingin menambah jumlah koin pada game dan akan berkurang jika player membeli level pada game dengan memanggil modul `GameManager.Instance.AddGold(-upgradeCost)` 
 # 7. Other Notes
 Pembuatan game ini menggunakan package Firebase Storage dan Firebase Analytics dengan versi Firebase 8.3.0
 
