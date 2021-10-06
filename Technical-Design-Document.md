@@ -1,4 +1,7 @@
 # Technical Design Document
+
+***
+
 ## [Incremental Game]
 # Content Version History
 | Time           | Version | Author                     | Changes                                    |
