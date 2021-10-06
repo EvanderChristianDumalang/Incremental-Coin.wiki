@@ -1,12 +1,13 @@
 # Technical Design Document
 ## [Incremental Game]
 # Content Version History
-| Time           | Version | Author                     | Changes                                  |
-| -------------- | ------- | -------------------------- | ---------------------------------------- |
-| 04 - 10 - 2021 | 0.0     | Evander Christian Dumalang | Initial Document                         |
-| 04 - 10 - 2021 | 1.0     | Evander Christian Dumalang | Adding Chapter 1 and Chapter 2           |
-| 05 - 10 - 2021 | 1.1     | Evander Christian Dumalang | Adding Chapter 3 and Chapter 4           |
-| 06 - 10 - 2021 | 1.2     | Evander Christian Dumalang | Adding Chapter 5, Chapter 6 and Chapter7 |
+| Time           | Version | Author                     | Changes                                    |
+| -------------- | ------- | -------------------------- | ------------------------------------------ |
+| 04 - 10 - 2021 | 0.0     | Evander Christian Dumalang | Initial Document                           |
+| 04 - 10 - 2021 | 1.0     | Evander Christian Dumalang | Adding Chapter 1 and Chapter 2             |
+| 05 - 10 - 2021 | 2.0     | Evander Christian Dumalang | Adding Chapter 3 and Chapter 4             |
+| 06 - 10 - 2021 | 3.0     | Evander Christian Dumalang | Adding Chapter 5, Chapter 6, and Chapter 7 |
+| 06 - 10 - 2021 | 4.0     | Evander Christian Dumalang | Finishing Document                         | 
 # Table of Content
 *  Template Version history
 *  Content Version History
