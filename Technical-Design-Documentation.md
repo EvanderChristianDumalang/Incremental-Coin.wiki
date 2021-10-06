@@ -1,12 +1,12 @@
 # Technical Design Document
 ## [Incremental Game]
 # Content Version History
-| Time           | Version | Author                     | Changes                        |
-| -------------- | ------- | -------------------------- | ------------------------------ |
-| 09 - 09 - 2021 | 0.0     | Evander Christian Dumalang | Initial Document               |
-| 10 - 09 - 2021 | 1.0     | Evander Christian Dumalang | Incremental Game Finishing     |
-| 30 - 09 - 2021 | 1.1     | Evander Christian Dumalang | Adding Save on Local Device    |
-| 31 - 09 - 2021 | 1.2     | Evander Christian Dumalang | Adding Save via Cloud Firebase |
+| Time           | Version | Author                     | Changes                                  |
+| -------------- | ------- | -------------------------- | ---------------------------------------- |
+| 04 - 10 - 2021 | 0.0     | Evander Christian Dumalang | Initial Document                         |
+| 04 - 10 - 2021 | 1.0     | Evander Christian Dumalang | Adding Chapter 1 and Chapter 2           |
+| 05 - 10 - 2021 | 1.1     | Evander Christian Dumalang | Adding Chapter 3 and Chapter 4           |
+| 06 - 10 - 2021 | 1.2     | Evander Christian Dumalang | Adding Chapter 5, Chapter 6 and Chapter7 |
 # Table of Content
 *  Template Version history
 *  Content Version History
@@ -36,18 +36,18 @@
 -  6.2 Blablabla Module
 7. Other Notes
 # 1. Introduction
-Incremental game merupakan game casual idle clicker di mana pemain diharuskan untuk menekan coin berkali-kali untuk menambahkan jumlah coin yang dimiliki juga dengan meningkatkan level pada game, pemain akan mendapatkan lebih banyak coin pada game. Game ini akan mengsimulasikan ilmu fisika (physics) di dalamnya, serta mengimplementasikan konsep inheritance dalam Object-Oriented Programming (OOP).
+_Incremental_ game merupakan game casual _idle clicker_ di mana pemain diharuskan untuk menekan koin berkali-kali untuk menambahkan jumlah koin yang dimiliki juga dengan meningkatkan level pada game, pemain akan mendapatkan lebih banyak koin pada game. Game ini akan mengsimulasikan ilmu fisika (_physics_) di dalamnya, serta mengimplementasikan konsep inheritance dalam _Object-Oriented Programming_ (OOP).
 ## 1.1 Purpose & Objective
-Incremental game ditargetkan untuk pemain casual, terutama untuk pemain yang sibuk dan hanya bisa bermain disela-sela kesibukan aktifitas para pemain.
-Target utama game ini adalah untuk mendapatkan coin yang banyak serta untuk menaikkan level skill di game agar mendapatkan coin yang lebih banyak lagi.
+_Incremental_ game ditargetkan untuk pemain _casual_, terutama untuk pemain yang sibuk dan hanya bisa bermain disela-sela kesibukan aktifitas para pemain.
+Target utama game ini adalah untuk mendapatkan koin yang banyak serta untuk menaikkan level _skill_ di game agar mendapatkan koin yang lebih banyak lagi.
 ## 1.2 Project Scope
 Pada game ini akan diimplementasikan fitur-fitur berikut:
-* Membuat bagian di mana pemain dapat tapping secara terus menerus
-* Membuat auto collect coin pada game
-* Membuat UI untuk coin dan auto collect
-* Membuat unlock level dan level pada game
-* Membuat achievement
-* Save local dan cloud
+* Membuat bagian di mana pemain dapat _tapping_ secara terus menerus
+* Membuat _auto collect_ koin pada game
+* Membuat UI untuk koin dan _auto collect_
+* Membuat _unlock_ level dan level pada game
+* Membuat _achievement_
+* _Save local dan cloud_
 # 2. Technical Overview
 ## 2.1 Target System Requirements
 Platform/OS: Android 9 API level 28
@@ -59,7 +59,7 @@ RAM: 512 MB
 | **Prog** | Firebase                     | Ver 8.3.0       |
 | **Prog** | Visual Studio Community 2019 | Ver 16.11.2     |
 ## 2.3 Engines & Middleware
-Game ini akan dibuat dengan menggunakan Unity2D game engine. Physics dalam game pun akan menggunakan fitur Physics2D dari Unity untuk mempermudah pengerjaan, serta menggunakan Firebase untuk storage save files dan analytics untuk analisis penggunaan aplikasi.
+Game ini akan dibuat dengan menggunakan _Unity2D game engine_. _Physics_ dalam game pun akan menggunakan fitur _Physics2D_ dari Unity untuk mempermudah pengerjaan, serta menggunakan Firebase untuk storage save files dan analytics untuk analisis penggunaan aplikasi.
 ## 2.4 File Format
 | File Type     | Extension     | Use                   |
 | ------------- | ------------- | --------------------- |
@@ -107,22 +107,22 @@ Solusi pertama dan kedua sangat bagus karena ketika luring file tetap bisa disim
 ### 6.1.1 Description
 Modul ini digunakan untuk menambah tipe _achievement_ pada game
 ### 6.1.2 How to Use
-Tipe _achievement_ bisa ditambah misalkan jumlah koin yang dimiliki maka dengan menambahkan _GoldAmount_ dan dibuat logikanya ketika pemain mencapai jumlah koin tertentu maka pemain mendapat _achievement_
+Tipe _achievement_ bisa ditambah misalkan jumlah koin yang dimiliki maka dengan menambahkan _GoldAmount_ dan dibuat logikanya ketika pemain mencapai jumlah koin tertentu maka pemain mendapat _achievement_ yang menandakan player mencapai jumlah koin tertentu (500 koin, 5000 koin, dll)
 ## 6.2 UserDataManager.Save(bool uploadToCloud = false)
 ### 6.2.1 Description
-Modul ini digunakan untuk menyimpan pencapaian pemain ke local & cloud storage. Di dalam modul ini dikasih pilihan apakah mau menyimpan pencapaian pemain di cloud atau tidak tergantung dari nilai parameter itu sendiri.
+Modul digunakan untuk menyimpan _progress_ pemain dalam game secara luring dan secara daring
 ### 6.2.2 How to Use
-Bila ingin menyimpan suatu pencapaian pemain ke cloud atau local storage, maka kita tinggal memanggil modul tersebut. Apabila kita ingin menyimpannya ke cloud storage maka tinggal kasih nilai `true` pada parameter dalam modul.
+Penyimpanan dilakukan dengan memanggil modul ini, apabila ingin menyimpan secara daring maka kita beri _value_ `true` pada modul ini
 ## 6.3 UserDataManager.Progress.Gold
 ### 6.3.1 Description
-Modul ini digunakan untuk menyimpan nilai gold pada game ini. Nilai dari modul ini bisa bertambah apabila pemain terus meng-klik koin atau berkurang apabila nilai dari modul ini digunakan untuk membeli/upgrade item.
+Modul digunakan untuk menyimpan jumlah koin pada game, jumlahnya akan bertambah secara terus menerus dan akan berkurang jika digunakan untuk membeli level di game
 ### 6.3.2 How to Use
-Modul ini digunakan ketika kita ingin menambah atau mengurangi gold pada Game. Modul ini juga bisa digunakan sebagai perbandingan harga item. Sebagai contoh : apabila nilai dari modul ini kurang dari harga item, maka kita belum bisa membeli item tersebut.
+Penambahan koin pada game jika kita menekan koin utama secara berulang-ulang dan akan berkurang jika pemain membeli level pada game dan jika koin belum tercapai jumlahnya untuk membeli level maka pemain tidak akan bisa membeli level itu
 ## 6.4 GameManager.AddGold(double value)
 ### 6.4.1 Description
-Modul ini digunakan untuk menambah nilai Gold pada game. Apabila modul ini dipanggil maka otomatis nilai dari modul `UserDataManager.Progress.Gold` juga bertambah sesuai dengan nilai paramater `value` dan langsung menyimpan pencapaian pemain dengan memanggil modul `UserDataManager.Save(bool uploadToCloud = false)`.
+Modul digunakan untuk menambah koin pada game, `modul UserDataManager.Progress.Gold` dipanggil untuk menyimpan jumlah koin yang sudah dimiliki dan akan disimpan secara luring pada `UserDataManager.Save(bool uploadToCloud = false)` dan daring pada `UserDataManager.Save(bool uploadToCloud = true)`
 ### 6.4.2 How to Use
-Modul ini digunakan ketika kita ingin menambah/Mengurangi gold pada Game. Contoh penggunaannya pada skrip TapArea.CS ketika setelah meng-upgrade item, maka dipanggil modul `GameManager.Instance.AddGold (-upgradeCost)` yang mengurangi nilai Gold pada game.
+Modul digunakan ketika pemain ingin menambah jumlah koin pada game dan akan berkurang jika player membeli level pada game dengan memanggil modul GameManager.Instance.AddGold(-upgradeCost)` 
 # 7. Other Notes
-Belum ada penambahan lagi untuk Incremental game
+Pembuatan game ini menggunakan package Firebase Storage dan Firebase Analytics dengan versi Firebase 8.3.0
 
