@@ -97,11 +97,11 @@ Solusi pertama dan kedua sangat bagus karena ketika luring file tetap bisa disim
 ![Activity Diagram](https://cdn.discordapp.com/attachments/870562474313801769/895211347938258944/unknown.png)
 # 5. Administrative Data
 ## 5.1 Server 
-| Item           | Value                                           | Note                                           |
-| -------------- | ----------------------------------------------- | ---------------------------------------------- |
-| Host IP        | Dynamic IP                                      | Tidak mempunyai IP pasti karna selalu berganti |
-| Domain Name    | gs://dilo---incremental-game-8d168.appspot.com/ | Domain storage firebase                        |
-| Google Account | Evansimba666@gmail.com                          | Akun google yang digunakan                     |
+| Item           | Value                                           | Note                                            |
+| -------------- | ----------------------------------------------- | ----------------------------------------------- |
+| Host IP        | Dynamic IP                                      | Tidak mempunyai IP pasti karena selalu berganti |
+| Domain Name    | gs://dilo---incremental-game-8d168.appspot.com/ | Domain storage firebase                         |
+| Google Account | Evansimba666@gmail.com                          | Akun google yang digunakan                      |
 # 6. Reusable Codes
 ## 6.1 public enum AchievementType
 ### 6.1.1 Description
