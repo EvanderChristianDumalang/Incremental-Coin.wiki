@@ -23,7 +23,13 @@
 -  2.5 Technical Code
 3. Technical Feature
 -  3.1 Auto Collect
+   - 3.1.1 Solution 1
+   - 3.1.2 Solution 2
+   - 3.1.3 Selected Implementation
 -  3.2 Saving Data
+   - 3.2.1 Solution 1
+   - 3.2.2 Solution 2
+   - 3.2.3 Selected Implementation
 4. Technical Design
 -  4.1 System Architecture
 -  4.2 Class Diagram
@@ -31,9 +37,17 @@
 -  5.1 Server
 6. Reusable Codes
 -  6.1 public enum AchievementType
+   - 6.1.1 Description
+   - 6.1.2 How to Use
 -  6.2 UserDataManager.Save(bool uploadToCloud = false)
+   - 6.2.1 Description
+   - 6.2.2 How to Use
 -  6.3 UserDataManager.Progress.Gold
+   - 6.3.1 Description
+   - 6.3.2 How to Use
 -  6.4 GameManager.AddGold(double value)
+   - 6.4.1 Description
+   - 6.4.2 How to Use
 7. Other Notes
 # 1. Introduction
 _Incremental_ game merupakan game casual _idle clicker_ di mana pemain diharuskan untuk menekan koin berkali-kali untuk menambahkan jumlah koin yang dimiliki juga dengan meningkatkan level pada game, pemain akan mendapatkan lebih banyak koin pada game. Game ini akan mengsimulasikan ilmu fisika (_physics_) di dalamnya, serta mengimplementasikan konsep inheritance dalam _Object-Oriented Programming_ (OOP).
@@ -80,7 +94,7 @@ _Auto Collect_ dibuat untuk mengumpulkan koin secara otomatis tanpa menekan koin
 _Auto collect_ akan secara otomatis menambah jumlah koin yang dimiliki pemain tiap detiknya secara terus menerus ketika pemain aktif
 ### 3.1.2 Solution 2
 _Auto collect_ bisa ditingkatkan dengan mengikuti level dari pemain makin tinggi maka akan makin besar jumlah koin yang bisa dikumpulkan secara otomatis
-### 3.1.3 Selected Implemetation
+### 3.1.3 Selected Implementation
 Solusi kedua lebih meningkatkan semangat pemain untuk menaikkan level dibandingkan solusi pertama dimana solusi pertama memiliki jumlah pasti dalam mengumpulkan koin
 ## 3.2 Saving Data
 Menyimpan data agar ketika game dimainkan pemain tidak mengulang dari awal
@@ -88,7 +102,7 @@ Menyimpan data agar ketika game dimainkan pemain tidak mengulang dari awal
 Menyimpan data secara luring langsung dalam perangkat sehingga cepat digunakkan
 ### 3.2.2 Solution 2
 Menyimpan data secara daring agar data aman sehingga tidak terjadi masalah pada data
-### 3.2.3 Selected Implemetation
+### 3.2.3 Selected Implementation
 Solusi pertama dan kedua sangat bagus karena ketika luring file tetap bisa disimpan, dan akan diupload ketika daring
 # 4. Technical Design
 ## 4.1 Class Diagram
