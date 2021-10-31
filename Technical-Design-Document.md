@@ -111,7 +111,7 @@ Solusi pertama dan kedua sangat bagus karena ketika luring file tetap bisa disim
 ## 4.1 Class Diagram
 ![Class Diagram](https://cdn.discordapp.com/attachments/865590787050569752/895224215127621663/unknown.png)
 ## 4.2 Activity Diagram
-![Activity Diagram](https://cdn.discordapp.com/attachments/870562474313801769/895211347938258944/unknown.png)
+![Activity Diagram](https://cdn.discordapp.com/attachments/865590787050569752/904265954828099614/unknown.png)
 # 5. Administrative Data
 ## 5.1 Server 
 | Item           | Value                                           | Note                                            |
